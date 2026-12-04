@@ -393,8 +393,18 @@
             align-items: center;
             justify-content: center;
             position: relative;
-            background: linear-gradient(135deg, var(--color-ocean-dark) 0%, var(--color-ocean) 50%, var(--color-seafoam-dark) 100%);
+            background-image: url('images/hero-bg.jpg');
+            background-size: cover;
+            background-position: center;
             overflow: hidden;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.3);
+            pointer-events: none;
         }
 
         .hero::before {
@@ -403,11 +413,12 @@
             inset: 0;
             background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
             pointer-events: none;
+            z-index: 1;
         }
 
         .hero-content {
             position: relative;
-            z-index: 1;
+            z-index: 10;
             text-align: center;
             color: var(--color-white);
             max-width: 800px;
@@ -1031,7 +1042,7 @@
 
                     <article class="destination-card" data-search-title="Talicud Island Marine Sanctuary" data-search-category="Destinations" data-search-keywords="marine sanctuary snorkeling diving coral reefs talicud">
                         <div class="destination-image">
-                            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80" alt="Talicud Island Marine Sanctuary coral reef" loading="lazy">
+                            <img src="images/talicud.jpg" alt="Talicud Island Marine Sanctuary coral reef" loading="lazy">
                             <span class="destination-tag">Marine Park</span>
                         </div>
                         <div class="destination-content">
@@ -1051,14 +1062,14 @@
 
                     <article class="destination-card" data-search-title="Hagimit Falls" data-search-category="Destinations" data-search-keywords="waterfall swimming nature trail picnic babak">
                         <div class="destination-image">
-                            <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=800&q=80" alt="Hagimit Falls multi-tiered waterfall" loading="lazy">
+                            <img src="images/hagimit.jpg" alt="Hagimit Falls multi-tiered waterfall" loading="lazy">
                             <span class="destination-tag">Waterfall</span>
                         </div>
                         <div class="destination-content">
                             <h3>Hagimit Falls</h3>
                             <div class="destination-location">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                                Babak, Samal
+                                Cawag, Samal
                             </div>
                             <p>Multi-tiered waterfall with natural swimming pools surrounded by lush tropical forest.</p>
                             <div class="destination-highlights">
@@ -1091,7 +1102,7 @@
 
                     <article class="destination-card" data-search-title="Monfort Bat Cave" data-search-category="Destinations" data-search-keywords="bat cave wildlife sunset guinness record tambo">
                         <div class="destination-image">
-                            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=800&q=80" alt="Monfort Bat Cave entrance" loading="lazy">
+                            <img src="images/batcave.jpg" alt="Monfort Bat Cave with millions of fruit bats" loading="lazy">
                             <span class="destination-tag">Cave</span>
                         </div>
                         <div class="destination-content">
@@ -1163,7 +1174,7 @@
                     </article>
 
                     <article class="activity-card" data-search-title="Waterfall Trekking" data-search-category="Activities" data-search-keywords="waterfall trekking hiking hagimit falls nature">
-                        <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=600&q=80" alt="Waterfall trekking in tropical forest" loading="lazy" class="activity-image">
+                        <img src="images/hagimit.jpg" alt="Waterfall trekking at Hagimit Falls" loading="lazy" class="activity-image">
                         <div class="activity-icon" style="background: linear-gradient(135deg, var(--color-coral), var(--color-coral-light));">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M12 2l0 20"/></svg>
                         </div>
@@ -1185,7 +1196,7 @@
                     </article>
 
                     <article class="activity-card" data-search-title="Wildlife Encounter" data-search-category="Activities" data-search-keywords="wildlife bats monfort cave sunset guinness">
-                        <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=600&q=80" alt="Fruit bats at Monfort Bat Cave" loading="lazy" class="activity-image">
+                        <img src="images/batcave.jpg" alt="Fruit bats at Monfort Bat Cave" loading="lazy" class="activity-image">
                         <div class="activity-icon" style="background: linear-gradient(135deg, var(--color-ocean), var(--color-ocean-light));">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M8 14l4 4 8-8"/></svg>
                         </div>
@@ -1276,14 +1287,14 @@
                         </figcaption>
                     </figure>
                     <figure class="gallery-item" role="listitem">
-                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80" alt="Coral Gardens at Talicud" loading="lazy">
+                        <img src="images/talicud.jpg" alt="Coral Gardens at Talicud" loading="lazy">
                         <figcaption class="gallery-overlay">
                             <h4>Coral Gardens</h4>
                             <p>Vibrant marine life at Talicud</p>
                         </figcaption>
                     </figure>
                     <figure class="gallery-item tall" role="listitem">
-                        <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=800&q=80" alt="Hagimit Falls" loading="lazy">
+                        <img src="images/hagimit.jpg" alt="Hagimit Falls" loading="lazy">
                         <figcaption class="gallery-overlay">
                             <h4>Hagimit Falls</h4>
                             <p>Natural swimming pools in the forest</p>
@@ -1297,7 +1308,7 @@
                         </figcaption>
                     </figure>
                     <figure class="gallery-item" role="listitem">
-                        <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=800&q=80" alt="Monfort Bat Cave" loading="lazy">
+                        <img src="images/batcave.jpg" alt="Monfort Bat Cave" loading="lazy">
                         <figcaption class="gallery-overlay">
                             <h4>Monfort Bat Cave</h4>
                             <p>Millions of fruit bats at sunset</p>
